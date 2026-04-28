@@ -1,0 +1,1359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEET 2026 – Organic Chemistry Master Notes</title>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0f1e;
+    --card: #111827;
+    --card2: #0f172a;
+    --border: #1e293b;
+    --accent: #38bdf8;
+    --accent2: #818cf8;
+    --accent3: #34d399;
+    --accent4: #fb923c;
+    --accent5: #f472b6;
+    --accent6: #facc15;
+    --accent7: #a78bfa;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --red: #f87171;
+    --green: #4ade80;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: 'Nunito', sans-serif; font-size: 14px; line-height: 1.65; }
+
+  /* HERO */
+  .hero {
+    background: linear-gradient(135deg, #0a0f1e 0%, #0f172a 50%, #12182e 100%);
+    border-bottom: 1px solid var(--border); padding: 36px 24px 28px; text-align: center; position: relative; overflow: hidden;
+  }
+  .hero::before { content: ''; position: absolute; top: -60px; left: 50%; transform: translateX(-50%); width: 700px; height: 200px; background: radial-gradient(ellipse, rgba(129,140,248,0.12) 0%, transparent 70%); pointer-events: none; }
+  .hero-badge { display: inline-block; background: rgba(129,140,248,0.1); border: 1px solid rgba(129,140,248,0.3); color: var(--accent2); font-family: 'Rajdhani', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 3px; padding: 4px 14px; border-radius: 20px; margin-bottom: 12px; text-transform: uppercase; }
+  .hero h1 { font-family: 'Rajdhani', sans-serif; font-size: 2.6em; font-weight: 700; background: linear-gradient(90deg, var(--accent4), var(--accent2), var(--accent5)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; letter-spacing: 1px; }
+  .hero-sub { color: var(--muted); font-size: 13px; margin-top: 6px; font-weight: 600; letter-spacing: 1px; }
+  .stats-row { display: flex; justify-content: center; gap: 20px; margin-top: 18px; flex-wrap: wrap; }
+  .stat { background: rgba(255,255,255,0.04); border: 1px solid var(--border); padding: 8px 18px; border-radius: 8px; text-align: center; }
+  .stat-num { font-family: 'Rajdhani', sans-serif; font-size: 1.5em; font-weight: 700; color: var(--accent2); }
+  .stat-lbl { font-size: 10px; color: var(--muted); letter-spacing: 1px; text-transform: uppercase; }
+
+  /* NAV */
+  .toc { background: var(--card2); border-bottom: 1px solid var(--border); padding: 14px 16px; display: flex; flex-wrap: wrap; gap: 7px; justify-content: center; }
+  .toc a { display: inline-flex; align-items: center; gap: 5px; padding: 5px 11px; border-radius: 6px; font-family: 'Rajdhani', sans-serif; font-weight: 600; font-size: 11.5px; letter-spacing: 0.5px; text-decoration: none; border: 1px solid var(--border); transition: all 0.2s; }
+  .toc a:hover { transform: translateY(-1px); }
+  .t1 { color: var(--accent4); background: rgba(251,146,60,0.07); } .t1:hover { background: rgba(251,146,60,0.18); border-color: var(--accent4); }
+  .t2 { color: var(--accent2); background: rgba(129,140,248,0.07); } .t2:hover { background: rgba(129,140,248,0.18); border-color: var(--accent2); }
+  .t3 { color: var(--accent3); background: rgba(52,211,153,0.07); } .t3:hover { background: rgba(52,211,153,0.18); border-color: var(--accent3); }
+  .t4 { color: var(--accent); background: rgba(56,189,248,0.07); } .t4:hover { background: rgba(56,189,248,0.18); border-color: var(--accent); }
+  .t5 { color: var(--accent5); background: rgba(244,114,182,0.07); } .t5:hover { background: rgba(244,114,182,0.18); border-color: var(--accent5); }
+  .t6 { color: var(--accent6); background: rgba(250,204,21,0.07); } .t6:hover { background: rgba(250,204,21,0.18); border-color: var(--accent6); }
+  .t7 { color: var(--accent7); background: rgba(167,139,250,0.07); } .t7:hover { background: rgba(167,139,250,0.18); border-color: var(--accent7); }
+  .t8 { color: var(--green); background: rgba(74,222,128,0.07); } .t8:hover { background: rgba(74,222,128,0.18); border-color: var(--green); }
+
+  /* SECTION BANNERS */
+  .part-banner { padding: 12px 20px; margin: 32px 0 0; border-radius: 10px; font-family: 'Rajdhani', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; text-align: center; }
+  .part-xi { background: linear-gradient(90deg, rgba(251,146,60,0.12), rgba(244,114,182,0.12)); border: 1px solid rgba(251,146,60,0.25); color: var(--accent4); }
+  .part-xii { background: linear-gradient(90deg, rgba(56,189,248,0.12), rgba(129,140,248,0.12)); border: 1px solid rgba(56,189,248,0.25); color: var(--accent); }
+
+  /* CONTAINER */
+  .container { max-width: 1100px; margin: 0 auto; padding: 20px 16px 40px; }
+
+  /* SECTION HEADERS */
+  .sec-header { display: flex; align-items: center; gap: 14px; margin: 36px 0 18px; padding-bottom: 12px; border-bottom: 1px solid var(--border); }
+  .sec-icon { width: 38px; height: 38px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
+  .sec-title { font-family: 'Rajdhani', sans-serif; font-size: 1.55em; font-weight: 700; letter-spacing: 0.5px; }
+  .sec-tag { margin-left: auto; font-size: 10px; letter-spacing: 2px; font-family: 'Rajdhani', sans-serif; font-weight: 600; padding: 3px 10px; border-radius: 4px; text-transform: uppercase; white-space: nowrap; }
+
+  /* CARDS */
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 13px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 13px; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; }
+  @media(max-width:620px) { .two-col { grid-template-columns: 1fr; } }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 15px; position: relative; overflow: hidden; }
+  .card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; }
+  .card-b1::before { background: linear-gradient(90deg, var(--accent4), transparent); }
+  .card-b2::before { background: linear-gradient(90deg, var(--accent2), transparent); }
+  .card-b3::before { background: linear-gradient(90deg, var(--accent3), transparent); }
+  .card-b4::before { background: linear-gradient(90deg, var(--accent), transparent); }
+  .card-b5::before { background: linear-gradient(90deg, var(--accent5), transparent); }
+  .card-b6::before { background: linear-gradient(90deg, var(--accent6), transparent); }
+  .card-b7::before { background: linear-gradient(90deg, var(--accent7), transparent); }
+  .card-b8::before { background: linear-gradient(90deg, var(--green), transparent); }
+  .card-title { font-family: 'Rajdhani', sans-serif; font-size: 1em; font-weight: 700; letter-spacing: 0.5px; margin-bottom: 10px; display: flex; align-items: center; gap: 8px; }
+
+  ul.notes { list-style: none; padding: 0; }
+  ul.notes li { padding: 4px 0 4px 16px; position: relative; color: var(--text); font-size: 13px; border-bottom: 1px solid rgba(255,255,255,0.03); }
+  ul.notes li:last-child { border-bottom: none; }
+  ul.notes li::before { content: '▸'; position: absolute; left: 0; color: var(--muted); font-size: 10px; top: 6px; }
+
+  /* FORMULA BOXES */
+  .formula { background: rgba(251,146,60,0.08); border: 1px solid rgba(251,146,60,0.22); border-radius: 8px; padding: 8px 12px; margin: 6px 0; font-family: 'Fira Mono', monospace; font-size: 12.5px; color: var(--accent4); }
+  .formula-b { background: rgba(56,189,248,0.08); border: 1px solid rgba(56,189,248,0.22); border-radius: 8px; padding: 8px 12px; margin: 6px 0; font-family: 'Fira Mono', monospace; font-size: 12.5px; color: var(--accent); }
+  .formula-p { background: rgba(129,140,248,0.08); border: 1px solid rgba(129,140,248,0.22); border-radius: 8px; padding: 8px 12px; margin: 6px 0; font-family: 'Fira Mono', monospace; font-size: 12.5px; color: var(--accent2); }
+  .formula-g { background: rgba(52,211,153,0.08); border: 1px solid rgba(52,211,153,0.22); border-radius: 8px; padding: 8px 12px; margin: 6px 0; font-family: 'Fira Mono', monospace; font-size: 12.5px; color: var(--accent3); }
+  .formula-y { background: rgba(250,204,21,0.08); border: 1px solid rgba(250,204,21,0.22); border-radius: 8px; padding: 8px 12px; margin: 6px 0; font-family: 'Fira Mono', monospace; font-size: 12.5px; color: var(--accent6); }
+
+  /* HIGHLIGHT TAGS */
+  .hl { display: inline-block; padding: 1px 7px; border-radius: 4px; font-size: 12px; font-weight: 700; margin: 1px; }
+  .hl-b { background: rgba(56,189,248,0.15); color: var(--accent); }
+  .hl-p { background: rgba(129,140,248,0.15); color: var(--accent2); }
+  .hl-g { background: rgba(52,211,153,0.15); color: var(--accent3); }
+  .hl-o { background: rgba(251,146,60,0.15); color: var(--accent4); }
+  .hl-r { background: rgba(248,113,113,0.15); color: var(--red); }
+  .hl-y { background: rgba(250,204,21,0.15); color: var(--accent6); }
+  .hl-v { background: rgba(167,139,250,0.15); color: var(--accent7); }
+  .hl-gr { background: rgba(74,222,128,0.15); color: var(--green); }
+
+  /* ALERTS */
+  .alert { border-radius: 8px; padding: 10px 14px; margin: 8px 0; font-size: 13px; display: flex; gap: 8px; align-items: flex-start; }
+  .alert-icon { font-size: 14px; flex-shrink: 0; margin-top: 1px; }
+  .alert-warn { background: rgba(250,204,21,0.08); border: 1px solid rgba(250,204,21,0.2); }
+  .alert-warn .alert-icon { color: var(--accent6); }
+  .alert-tip { background: rgba(52,211,153,0.08); border: 1px solid rgba(52,211,153,0.2); }
+  .alert-tip .alert-icon { color: var(--accent3); }
+  .alert-imp { background: rgba(248,113,113,0.08); border: 1px solid rgba(248,113,113,0.2); }
+  .alert-imp .alert-icon { color: var(--red); }
+  .alert-info { background: rgba(129,140,248,0.08); border: 1px solid rgba(129,140,248,0.2); }
+  .alert-info .alert-icon { color: var(--accent2); }
+
+  /* TABLES */
+  .tbl-wrap { overflow-x: auto; margin: 8px 0; border-radius: 8px; }
+  table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  th { background: rgba(129,140,248,0.1); color: var(--accent2); font-family: 'Rajdhani', sans-serif; font-weight: 600; padding: 8px 10px; text-align: left; letter-spacing: 0.5px; border-bottom: 1px solid rgba(129,140,248,0.2); }
+  td { padding: 7px 10px; border-bottom: 1px solid rgba(255,255,255,0.04); color: var(--text); }
+  tr:last-child td { border-bottom: none; }
+  tr:hover td { background: rgba(255,255,255,0.02); }
+
+  /* CHAIN / ORDER */
+  .chain { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin: 6px 0; font-family: 'Fira Mono', monospace; font-size: 12px; }
+  .chain-item { padding: 3px 10px; border-radius: 4px; background: rgba(129,140,248,0.1); color: var(--accent2); border: 1px solid rgba(129,140,248,0.2); }
+  .chain-sep { color: var(--muted); font-size: 14px; font-weight: 700; }
+
+  /* REACTION BOX */
+  .rxn { background: rgba(15,23,42,0.8); border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px; margin: 6px 0; font-family: 'Fira Mono', monospace; font-size: 12px; color: var(--text); line-height: 1.8; }
+  .rxn-arrow { color: var(--accent4); font-weight: bold; }
+  .rxn-cond { color: var(--muted); font-size: 10.5px; }
+  .rxn-prod { color: var(--accent3); }
+
+  /* MEMORY BOX */
+  .memory-box { background: linear-gradient(135deg, rgba(251,146,60,0.07), rgba(244,114,182,0.07)); border: 1px solid rgba(251,146,60,0.22); border-radius: 10px; padding: 12px 16px; margin: 10px 0; }
+  .memory-box .mem-title { font-family: 'Rajdhani', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 2px; color: var(--accent4); text-transform: uppercase; margin-bottom: 6px; }
+  .memory-box p, .memory-box ul { color: var(--text); font-size: 13px; }
+
+  /* REACTION FLOW */
+  .flow { background: var(--card2); border: 1px solid var(--border); border-radius: 10px; padding: 14px; margin: 8px 0; }
+  .flow-title { font-family: 'Rajdhani', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 1px; color: var(--muted); text-transform: uppercase; margin-bottom: 8px; }
+  .flow-row { display: flex; align-items: flex-start; gap: 10px; padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,0.03); font-size: 12.5px; }
+  .flow-row:last-child { border-bottom: none; }
+  .flow-reagent { font-family: 'Fira Mono', monospace; color: var(--accent4); min-width: 160px; font-size: 11.5px; padding-top: 2px; }
+  .flow-prod { color: var(--accent3); }
+
+  /* COMPARISON TABLE */
+  .comp-box { background: var(--card2); border: 1px solid var(--border); border-radius: 10px; padding: 14px; }
+  .comp-title { font-family: 'Rajdhani', sans-serif; font-size: 13px; font-weight: 700; color: var(--accent2); margin-bottom: 10px; }
+
+  /* MINI-SECTION HEADER */
+  .mini-head { font-family: 'Rajdhani', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 1px; margin: 14px 0 6px; padding-bottom: 4px; border-bottom: 1px dashed var(--border); }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-badge">🧬 NEET 2026 Organic Chemistry</div>
+  <h1>ORGANIC CHEMISTRY</h1>
+  <div class="hero-sub">Class XI + XII · Complete Master Notes · Reaction Mechanisms · All Named Reactions</div>
+  <div class="stats-row">
+    <div class="stat"><div class="stat-num">8</div><div class="stat-lbl">Chapters</div></div>
+    <div class="stat"><div class="stat-num">18-22</div><div class="stat-lbl">Qs/paper</div></div>
+    <div class="stat"><div class="stat-num">5-6 hrs</div><div class="stat-lbl">Revision time</div></div>
+    <div class="stat"><div class="stat-num">XI + XII</div><div class="stat-lbl">Combined</div></div>
+  </div>
+</div>
+
+<div class="toc">
+  <a href="#goc" class="t1">⚙️ GOC</a>
+  <a href="#hydro" class="t2">⛽ Hydrocarbons</a>
+  <a href="#iso" class="t3">🔀 Isomerism</a>
+  <a href="#haloalkane" class="t4">🧪 Haloalkanes</a>
+  <a href="#apo" class="t5">🍺 Alcohol/Phenol/Ether</a>
+  <a href="#aldket" class="t6">⚗️ Aldehyde/Ketone/Acid</a>
+  <a href="#amines" class="t7">💜 Amines</a>
+  <a href="#bio" class="t8">🧬 Biomolecules</a>
+</div>
+
+<div class="container">
+
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!-- PART XI BANNER -->
+<!-- ══════════════════════════════════════════════════════════════ -->
+<div class="part-banner part-xi">📘 CLASS XI – General Organic Chemistry + Hydrocarbons + Isomerism</div>
+
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!-- SECTION 1: GOC -->
+<!-- ══════════════════════════════════════════════════════════════ -->
+<div id="goc">
+  <div class="sec-header">
+    <div class="sec-icon" style="background:rgba(251,146,60,0.12);color:var(--accent4)">⚙️</div>
+    <div class="sec-title" style="color:var(--accent4)">1. GENERAL ORGANIC CHEMISTRY (GOC)</div>
+    <div class="sec-tag" style="background:rgba(251,146,60,0.1);color:var(--accent4);border:1px solid rgba(251,146,60,0.2)">~5 Qs/paper</div>
+  </div>
+
+  <!-- Bond Cleavage + Intermediates -->
+  <div class="grid">
+    <div class="card card-b1">
+      <div class="card-title" style="color:var(--accent4)">✂️ Bond Cleavage & Intermediates</div>
+      <div class="tbl-wrap">
+        <table>
+          <tr><th></th><th>Carbocation (C⁺)</th><th>Free Radical (C•)</th><th>Carbanion (C⁻)</th></tr>
+          <tr><td><b>Hybrid</b></td><td>sp²</td><td>sp²</td><td>sp³</td></tr>
+          <tr><td><b>Geometry</b></td><td>Trigonal planar</td><td>Trigonal planar</td><td>Trigonal pyramidal</td></tr>
+          <tr><td><b>Valence e⁻</b></td><td>6e⁻</td><td>7e⁻</td><td>8e⁻</td></tr>
+          <tr><td><b>Type</b></td><td>Electrophile, Lewis acid</td><td>Paramagnetic</td><td>Nucleophile, Lewis base</td></tr>
+          <tr><td><b>Magnetic</b></td><td>Diamagnetic</td><td>Paramagnetic</td><td>Diamagnetic</td></tr>
+        </table>
+      </div>
+      <div class="alert alert-warn">
+        <div class="alert-icon">⚠️</div>
+        <div>Homolytic fission → Free radicals (equal e⁻ distribution)<br>
+        Heterolytic fission → Ions (unequal e⁻; more EN atom gets both e⁻)</div>
+      </div>
+    </div>
+
+    <div class="card card-b1">
+      <div class="card-title" style="color:var(--accent4)">🎯 Electrophiles vs Nucleophiles</div>
+      <div class="two-col">
+        <div>
+          <div class="mini-head" style="color:var(--red)">Electrophiles (e⁻ poor)</div>
+          <ul class="notes">
+            <li>Cations: H⁺, R⁺, NO₂⁺, NO⁺, PhN₂⁺, R–C≡O⁺</li>
+            <li>Lewis acids: BF₃, AlCl₃, FeCl₃, ZnCl₂</li>
+            <li>Polar π bonds: CO₂, SO₃, POCl₃</li>
+            <li>Carbenes, nitrenes, carbocations</li>
+          </ul>
+        </div>
+        <div>
+          <div class="mini-head" style="color:var(--accent3)">Nucleophiles (e⁻ rich)</div>
+          <ul class="notes">
+            <li>Anions: OH⁻, X⁻, RO⁻, RCOO⁻, CN⁻, NH₂⁻</li>
+            <li>Lewis bases: H₂O, ROH, NH₃, RNH₂</li>
+            <li>Non-polar π bonds: alkenes, alkynes, benzene</li>
+          </ul>
+        </div>
+      </div>
+      <div class="alert alert-warn">
+        <div class="alert-icon">⚠️</div>
+        <div>O in H₃O⁺ and N in NH₄⁺ are NOT electrophiles (complete octet).<br>Na⁺, K⁺ are NOT electrophiles. All Lewis acids = electrophiles; Lewis bases = nucleophiles.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Electronic Effects -->
+  <div class="card card-b1" style="margin-top:13px">
+    <div class="card-title" style="color:var(--accent4)">⚡ Electronic Effects – Complete Summary</div>
+    <div class="grid-3">
+      <div>
+        <div class="mini-head" style="color:var(--accent4)">Inductive Effect (I-Effect)</div>
+        <ul class="notes">
+          <li>Through sigma bonds; decreases with distance</li>
+          <li><b>+I groups</b> (e⁻ releasing): alkyl groups: tert > sec > pri > CH₃; metals</li>
+          <li><b>−I groups</b> (e⁻ withdrawing): −NO₂ &gt; −CN &gt; −F &gt; −Cl &gt; −Br &gt; −I &gt; −OH &gt; −OR &gt; −NH₂ &gt; −C₆H₅ &gt; −H</li>
+          <li>General order: M &gt; H &gt; I</li>
+          <li>−CT₃ &gt; −CD₃ &gt; −CH₃ (I-effect)</li>
+        </ul>
+      </div>
+      <div>
+        <div class="mini-head" style="color:var(--accent2)">Mesomeric / Resonance (M-Effect)</div>
+        <ul class="notes">
+          <li>Through π conjugation; long range</li>
+          <li><b>+M groups</b> (e⁻ donating by resonance): −NH₂, −OH, −OR, −SR, halogens</li>
+          <li><b>−M groups</b> (e⁻ withdrawing by resonance): −CHO, −COR, −COOH, −NO₂, −CN</li>
+          <li>M effect operates only at ortho/para positions in benzene; (M)m = 0</li>
+          <li>Generally M &gt; I; but for halogens: −I &gt; +M</li>
+        </ul>
+      </div>
+      <div>
+        <div class="mini-head" style="color:var(--accent3)">Hyperconjugation (H-Effect)</div>
+        <ul class="notes">
+          <li>σ-C−H bond overlaps with adjacent π system or empty p-orbital</li>
+          <li>Applicable to: carbocation, free radical, alkene</li>
+          <li>NOT applicable to carbanion</li>
+          <li>Stability ∝ number of α-H atoms</li>
+          <li>−CH₃ &gt; −CD₃ &gt; −CT₃ (H-effect; opposite to I)</li>
+          <li>(H)ortho = (H)para, (H)meta = 0</li>
+          <li>Reverse hyperconjugation: −CCl₃</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Stability Orders -->
+  <div class="grid" style="margin-top:13px">
+    <div class="card card-b1">
+      <div class="card-title" style="color:var(--accent4)">📊 Stability Orders – MUST KNOW</div>
+      <div class="mini-head" style="color:var(--red)">Carbocation stability</div>
+      <div class="chain"><span class="chain-item">Allyl/Benzyl</span><span class="chain-sep">&gt;</span><span class="chain-item">3°</span><span class="chain-sep">&gt;</span><span class="chain-item">2°</span><span class="chain-sep">&gt;</span><span class="chain-item">1°</span><span class="chain-sep">&gt;</span><span class="chain-item">Methyl</span><span class="chain-sep">&gt;</span><span class="chain-item">Vinyl/Phenyl</span></div>
+      <div class="mini-head" style="color:var(--accent3)">Carbanion stability</div>
+      <div class="chain"><span class="chain-item">sp (most stable)</span><span class="chain-sep">&gt;</span><span class="chain-item">sp²</span><span class="chain-sep">&gt;</span><span class="chain-item">sp³</span></div>
+      <ul class="notes" style="margin-top:6px">
+        <li>−I effect → stabilises carbanion; +I effect → destabilises</li>
+        <li>−I effect → destabilises carbocation; +I effect → stabilises</li>
+      </ul>
+      <div class="mini-head" style="color:var(--accent2)">Free radical stability</div>
+      <div class="chain"><span class="chain-item">Allyl/Benzyl</span><span class="chain-sep">&gt;</span><span class="chain-item">3°</span><span class="chain-sep">&gt;</span><span class="chain-item">2°</span><span class="chain-sep">&gt;</span><span class="chain-item">1°</span><span class="chain-sep">&gt;</span><span class="chain-item">Methyl</span></div>
+    </div>
+
+    <div class="card card-b1">
+      <div class="card-title" style="color:var(--accent4)">🧪 Acid-Base Strength Rules</div>
+      <div class="mini-head" style="color:var(--red)">Acidic strength (HA → A⁻ + H⁺)</div>
+      <ul class="notes">
+        <li>Acidic strength ∝ stability of conjugate base (anion)</li>
+        <li>−I effect → ↑ acid strength | +I effect → ↓ acid strength</li>
+        <li><b>Order:</b> R-SO₃H &gt; picric acid &gt; RCOOH &gt; H₂CO₃ &gt; PhOH &gt; H₂O &gt; ROH &gt; HC≡CH &gt; NH₃</li>
+        <li><b>HX acids T→B:</b> HF &lt; HCl &lt; HBr &lt; HI (size ↑ → bond weak → easy loss of H⁺)</li>
+        <li><b>Oxyacids same CA:</b> ↑ OS → ↑ acid strength: HClO &lt; HClO₂ &lt; HClO₃ &lt; HClO₄</li>
+        <li>CF₃COOH &gt; CCl₃COOH &gt; CBr₃COOH &gt; CH₃COOH (−I effect)</li>
+      </ul>
+      <div class="mini-head" style="color:var(--accent3)">Basic strength</div>
+      <ul class="notes">
+        <li>Basic strength ∝ stability/availability of lone pair</li>
+        <li>+I effect → ↑ basic strength | −I effect → ↓</li>
+        <li>EN ↑ → Basic strength ↓</li>
+        <li>Aliphatic amines &gt; NH₃ &gt; Aniline &gt; Amide &gt; Pyrrole</li>
+        <li>Aqueous: R₂NH &gt; RNH₂ &gt; R₃N &gt; NH₃</li>
+        <li>Gas phase: R₃N &gt; R₂NH &gt; RNH₂ &gt; NH₃</li>
+        <li>Vinyl amine &lt; aniline (lone pair in resonance)</li>
+      </ul>
+    </div>
+
+    <div class="card card-b1">
+      <div class="card-title" style="color:var(--accent4)">🔄 Resonance – Key Rules</div>
+      <ul class="notes">
+        <li>All resonating structures (RS) are hypothetical; hybrid is real</li>
+        <li>Energy of hybrid &lt; energy of all RS (resonance stabilisation)</li>
+        <li>Conditions: conjugation must exist (π-π, π-lone pair, etc.)</li>
+        <li>2nd period atoms NEVER expand octet (no RS with &gt;4 bonds to C,N,O,F)</li>
+        <li>C=O, N=O, C≡N never show resonance with α-positive charge</li>
+        <li>LP in resonance → NOT counted for hybridisation</li>
+        <li>−ve/+ve/radical on doubly bonded atom in ring → localised (no resonance)</li>
+      </ul>
+      <div class="alert alert-tip">
+        <div class="alert-icon">💡</div>
+        <div><b>RS stability:</b> More bonds = more stable; no +ve charge on EN atom; complete octet = preferred; same charge on adjacent atoms = least stable</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Aromaticity -->
+  <div class="card card-b1" style="margin-top:13px">
+    <div class="card-title" style="color:var(--accent4)">⭕ Aromaticity (Hückel Rule)</div>
+    <div class="two-col">
+      <div>
+        <div class="formula">Aromatic: Cyclic + Planar + Conjugated + (4n+2) π e⁻ [n = 0,1,2,3...]</div>
+        <div class="formula" style="background:rgba(248,113,113,0.08); border-color:rgba(248,113,113,0.2); color:var(--red)">Anti-Aromatic: Cyclic + Planar + Conjugated + (4n) π e⁻ [n = 1,2,3...]</div>
+        <div class="formula-g">Non-aromatic: Fails any one condition</div>
+      </div>
+      <div>
+        <div class="tbl-wrap">
+          <table>
+            <tr><th>Species</th><th>π e⁻</th><th>n</th><th>Type</th></tr>
+            <tr><td>Benzene</td><td>6</td><td>1</td><td style="color:var(--accent3)">Aromatic</td></tr>
+            <tr><td>Cyclopentadienyl anion C₅H₅⁻</td><td>6</td><td>1</td><td style="color:var(--accent3)">Aromatic</td></tr>
+            <tr><td>Cyclopropenyl cation C₃H₃⁺</td><td>2</td><td>0</td><td style="color:var(--accent3)">Aromatic</td></tr>
+            <tr><td>Furan, Thiophene, Pyrrole</td><td>6</td><td>1</td><td style="color:var(--accent3)">Aromatic</td></tr>
+            <tr><td>Pyridine, Naphthalene</td><td>6, 10</td><td>1,2</td><td style="color:var(--accent3)">Aromatic</td></tr>
+            <tr><td>Cyclobutadiene</td><td>4</td><td>1</td><td style="color:var(--red)">Anti-Aromatic</td></tr>
+            <tr><td>Cyclooctatetraene (COT)</td><td>8</td><td>–</td><td style="color:var(--muted)">Non-Aromatic (tub shape)</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Tautomerism -->
+  <div class="card card-b1" style="margin-top:13px">
+    <div class="card-title" style="color:var(--accent4)">↔️ Tautomerism & Keto-Enol</div>
+    <div class="two-col">
+      <div>
+        <ul class="notes">
+          <li>Interconversion via H transfer within molecule</li>
+          <li>Condition: EWG (C=O, NO₂, CN) + α-H</li>
+          <li>Generally: Keto &gt;&gt; Enol (strong C=O bond)</li>
+          <li>Enol &gt; Keto when: aromaticity or intramolecular H-bond stabilises enol</li>
+        </ul>
+        <div class="formula-g">Acetylacetone (CH₃COCH₂COCH₃): Enol &gt; Keto (intramolecular H-bond + conjugation)</div>
+      </div>
+      <div>
+        <div class="alert alert-warn">
+          <div class="alert-icon">⚠️</div>
+          <div>Tautomers are NOT resonating structures! They differ in position of H and bond.<br>
+          HCHO → no α-H → no tautomerism<br>
+          (CH₃)₂CO → has α-H → shows tautomerism</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!-- SECTION 2: HYDROCARBONS -->
+<!-- ══════════════════════════════════════════════════════════════ -->
+<div id="hydro">
+  <div class="sec-header">
+    <div class="sec-icon" style="background:rgba(129,140,248,0.12);color:var(--accent2)">⛽</div>
+    <div class="sec-title" style="color:var(--accent2)">2. HYDROCARBONS (ALKANE, ALKENE, ALKYNE, BENZENE)</div>
+    <div class="sec-tag" style="background:rgba(129,140,248,0.1);color:var(--accent2);border:1px solid rgba(129,140,248,0.2)">~4 Qs/paper</div>
+  </div>
+
+  <!-- Alkene Reactions -->
+  <div class="card card-b2">
+    <div class="card-title" style="color:var(--accent2)">🔗 Alkene – Addition Reactions (EAR)</div>
+    <div class="tbl-wrap">
+      <table>
+        <tr><th>Reagent</th><th>Product / Rule</th><th>Note</th></tr>
+        <tr><td>HX (HBr, HCl)</td><td>Markovnikov: H→ less substituted C, X→ more substituted C</td><td>Stability of carbocation intermediate</td></tr>
+        <tr><td>HBr / ROOR (peroxide)</td><td>Anti-Markovnikov (Free radical): Br → less substituted C</td><td>Only HBr, not HCl/HI</td></tr>
+        <tr><td>X₂/CCl₄ (Br₂, Cl₂)</td><td>Anti addition; vicinal dihalide; bromonium ion intermediate</td><td>Decolourises Br₂ water</td></tr>
+        <tr><td>X₂/H₂O (HOX)</td><td>Halohydrin; OH→ more substituted, X→ less substituted</td><td>Markovnikov for OH</td></tr>
+        <tr><td>Dil. H₂SO₄ / H₂O</td><td>Markovnikov alcohol</td><td>Acidic hydration</td></tr>
+        <tr><td>BH₃/THF then H₂O₂/OH⁻</td><td>Anti-Markovnikov alcohol (syn addition)</td><td>Hydroboration-Oxidation</td></tr>
+        <tr><td>Hg(OAc)₂/H₂O then NaBH₄</td><td>Markovnikov alcohol (no rearrangement)</td><td>Oxymercuration-demercuration</td></tr>
+        <tr><td>O₃ then Zn/H₂O</td><td>Aldehydes/ketones (reductive ozonolysis)</td><td>Cleaves double bond</td></tr>
+        <tr><td>O₃ then H₂O</td><td>Aldehydes → carboxylic acids, Ketones stay</td><td>Oxidative ozonolysis</td></tr>
+        <tr><td>KMnO₄/H⁺</td><td>Complete oxidation: 1° C → CO₂, 2° C → ketone</td><td>Hot acidic KMnO₄</td></tr>
+        <tr><td>Cold dil. KMnO₄/OH⁻ (Baeyer's)</td><td>syn diol (vicinal diol)</td><td>Turns purple to colourless</td></tr>
+        <tr><td>Pd/H₂ (Catalytic reduction)</td><td>Alkane</td><td>Syn addition</td></tr>
+        <tr><td>Lindlar's catalyst (H₂)</td><td>Alkyne → cis-alkene</td><td>Partial reduction</td></tr>
+        <tr><td>Na/liq. NH₃ (Birch)</td><td>Alkyne → trans-alkene</td><td>Partial reduction</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- Alkyne Reactions -->
+  <div class="card card-b2" style="margin-top:13px">
+    <div class="card-title" style="color:var(--accent2)">⚡ Alkyne Special Reactions</div>
+    <div class="two-col">
+      <div>
+        <ul class="notes">
+          <li><b>Kucherov reaction:</b> HC≡CH + H₂O → CH₃CHO (Hg²⁺/H₂SO₄ catalyst)</li>
+          <li><b>Terminal alkyne acidity:</b> HC≡CR is acidic (gives H⁺); reacts with Na, NaNH₂</li>
+          <li><b>Silver/Copper test:</b> Terminal alkyne + AgNO₃/NH₃ → white ppt (silver acetylide); + Cu₂Cl₂/NH₃ → red ppt</li>
+          <li>sp C is more acidic than sp² &gt; sp³</li>
+          <li>Acidic order: HC≡CH &gt; H₂O &gt; NH₃ &gt; RH</li>
+        </ul>
+      </div>
+      <div>
+        <div class="rxn">R-C≡C-H <span class="rxn-arrow">+ NaNH₂ →</span> <span class="rxn-prod">R-C≡C⁻Na⁺ + NH₃</span><br>(Alkynide ion → good nucleophile)</div>
+        <div class="rxn">HC≡CH <span class="rxn-arrow">+ H₂SO₄/HgSO₄ →</span> <span class="rxn-prod">CH₃CHO</span><br>Internal alkyne → ketone</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Alkane Reactions -->
+  <div class="card card-b2" style="margin-top:13px">
+    <div class="card-title" style="color:var(--accent2)">🔩 Alkane – Free Radical Substitution (FRSR)</div>
+    <div class="two-col">
+      <div>
+        <ul class="notes">
+          <li>Mechanism: Initiation → Propagation → Termination</li>
+          <li>Reactivity of halogen: F₂ &gt; Cl₂ &gt; Br₂ &gt; I₂</li>
+          <li>Selectivity: Br₂ &gt;&gt; Cl₂ (Br₂ more selective; Cl₂ is non-selective)</li>
+          <li>Site of attack: 3° H &gt; 2° H &gt; 1° H</li>
+          <li>Cl₂/hν = no selectivity; Br₂/hν = high selectivity</li>
+          <li>Side chain halogenation of toluene: uses Cl₂/hν</li>
+          <li>Ring halogenation of toluene: uses Cl₂/AlCl₃</li>
+        </ul>
+      </div>
+      <div>
+        <div class="mini-head" style="color:var(--accent2)">General Preparations of Alkane</div>
+        <ul class="notes">
+          <li>Wurtz reaction: RX + 2Na + R'X → R-R' (dry ether)</li>
+          <li>Kolbe's electrolysis: 2RCOONa →(electrolysis)→ R-R + 2CO₂</li>
+          <li>Soda lime decarboxylation: RCOONa + NaOH →(CaO,Δ)→ R-H</li>
+          <li>Grignard + H₂O: RMgX + H₂O → RH</li>
+          <li>Clemmensen: C=O + Zn-Hg/HCl → CH₂</li>
+          <li>Wolff-Kishner: C=O + NH₂NH₂/KOH → CH₂</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Benzene -->
+  <div class="card card-b2" style="margin-top:13px">
+    <div class="card-title" style="color:var(--accent2)">⭕ Benzene – ESR & Directing Effects</div>
+    <div class="grid-3">
+      <div>
+        <div class="mini-head" style="color:var(--accent2)">Electrophilic Substitution (ESR)</div>
+        <div class="tbl-wrap">
+          <table>
+            <tr><th>Reaction</th><th>Reagent</th></tr>
+            <tr><td>Halogenation</td><td>X₂/FeCl₃ or AlCl₃</td></tr>
+            <tr><td>Nitration</td><td>Conc. HNO₃ + Conc. H₂SO₄</td></tr>
+            <tr><td>Sulphonation</td><td>Fuming H₂SO₄ (SO₃)</td></tr>
+            <tr><td>Friedel-Crafts alkylation</td><td>RX/AlCl₃</td></tr>
+            <tr><td>Friedel-Crafts acylation</td><td>RCOCl/AlCl₃</td></tr>
+            <tr><td>Gattermann-Koch</td><td>CO + HCl + AlCl₃/CuCl → CHO</td></tr>
+          </table>
+        </div>
+      </div>
+      <div>
+        <div class="mini-head" style="color:var(--accent3)">Ortho/Para Directors (Activating)</div>
+        <ul class="notes">
+          <li>−NH₂, −NHR, −NR₂ (strongest)</li>
+          <li>−OH, −OR</li>
+          <li>−NHCOR, −CH₃, alkyl groups</li>
+          <li>Halogens: o/p directors but DEACTIVATING (−I &gt; +M)</li>
+        </ul>
+        <div class="mini-head" style="color:var(--red)">Meta Directors (Deactivating)</div>
+        <ul class="notes">
+          <li>−NO₂, −CN, −CHO, −COR, −COOH, −SO₃H</li>
+          <li>−CF₃, −CCl₃ (−I only, no +M)</li>
+        </ul>
+      </div>
+      <div>
+        <div class="mini-head" style="color:var(--accent4)">Oxidation of Side Chain</div>
+        <ul class="notes">
+          <li>Any alkyl chain on benzene → COOH (KMnO₄/H⁺)</li>
+          <li>Etard reaction: PhCH₃ + CrO₂Cl₂ → PhCHO</li>
+          <li>V₂O₅/O₂ (industrial): PhCH₃ → maleic anhydride</li>
+          <li>Cumene + O₂ → cumene hydroperoxide → phenol + acetone</li>
+          <li>Para product is generally major (steric reason); exceptions: H-bonding or toluene + Cl₂/AlCl₃</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!-- SECTION 3: ISOMERISM -->
+<!-- ══════════════════════════════════════════════════════════════ -->
+<div id="iso">
+  <div class="sec-header">
+    <div class="sec-icon" style="background:rgba(52,211,153,0.12);color:var(--accent3)">🔀</div>
+    <div class="sec-title" style="color:var(--accent3)">3. ISOMERISM</div>
+    <div class="sec-tag" style="background:rgba(52,211,153,0.1);color:var(--accent3);border:1px solid rgba(52,211,153,0.2)">~3 Qs/paper</div>
+  </div>
+
+  <div class="grid">
+    <div class="card card-b3">
+      <div class="card-title" style="color:var(--accent3)">🌲 Types of Isomerism – Tree</div>
+      <div class="tbl-wrap">
+        <table>
+          <tr><th>Type</th><th>Condition</th><th>Min C (Alkane)</th></tr>
+          <tr><td>Chain (CI)</td><td>Same MF, same FG, different PCC</td><td>4</td></tr>
+          <tr><td>Position (PI)</td><td>Same FG, same PCC, different position of FG/MB</td><td>6 (alkane)</td></tr>
+          <tr><td>Ring-Chain (RCI)</td><td>Same MF, open vs closed chain</td><td>3</td></tr>
+          <tr><td>Functional Group (FGI)</td><td>Same MF, different FG</td><td>varies</td></tr>
+          <tr><td>Metamerism</td><td>Same polyvalent FG, different groups on it</td><td>varies</td></tr>
+          <tr><td>Tautomerism</td><td>Dynamic interconversion via H-transfer</td><td>–</td></tr>
+        </table>
+      </div>
+      <div class="alert alert-tip">
+        <div class="alert-icon">💡</div>
+        <div>DU (Degree of Unsaturation) = (2C+2+N−H−X)/2 | 1 DU = 1 π bond or 1 ring</div>
+      </div>
+    </div>
+
+    <div class="card card-b3">
+      <div class="card-title" style="color:var(--accent3)">📐 Geometrical Isomerism (GI)</div>
+      <ul class="notes">
+        <li>Condition: restricted rotation + different groups on each doubly-bonded carbon</li>
+        <li>Required: a ≠ b and c ≠ d (in C=C(a)(b) — C(c)(d)=)</li>
+        <li>Also in cyclic compounds (same condition)</li>
+      </ul>
+      <div class="mini-head" style="color:var(--accent3)">Z/E vs cis/trans</div>
+      <ul class="notes">
+        <li>cis = same groups on same side; trans = opposite sides</li>
+        <li>Z = zusammen (same priority on same side by CIP); E = entgegen (opposite)</li>
+        <li>Priority by CIP: higher atomic number gets higher priority</li>
+        <li>For multiple bonds: C=O treated as C(O)(O) and O(C)(C)</li>
+      </ul>
+      <div class="alert alert-warn">
+        <div class="alert-icon">⚠️</div>
+        <div>cis ≠ Z always! Priority rules (CIP) can differ from cis/trans.<br>
+        E.g. (Z)-but-2-enedioic acid = maleic acid (cis)</div>
+      </div>
+    </div>
+
+    <div class="card card-b3">
+      <div class="card-title" style="color:var(--accent3)">🔭 Optical Isomerism (OI)</div>
+      <ul class="notes">
+        <li>Condition: chiral center (4 different groups on sp³ C)</li>
+        <li>n chiral centers → max 2ⁿ stereoisomers</li>
+        <li>Plane of symmetry (POS) → optically inactive (meso compound)</li>
+        <li>Enantiomers: non-superimposable mirror images; same physical properties except optical rotation</li>
+        <li>Diastereomers: stereoisomers that are not enantiomers</li>
+        <li>Racemic mixture: 50% d + 50% l → optically inactive</li>
+      </ul>
+      <div class="mini-head" style="color:var(--accent3)">R/S Configuration (CIP Rules)</div>
+      <ul class="notes">
+        <li>Assign priority 1→4 by atomic number</li>
+        <li>Lowest priority group (4) away from you</li>
+        <li>1→2→3: Clockwise = R; Anti-clockwise = S</li>
+        <li>If lowest priority in front: reverse R/S</li>
+      </ul>
+      <div class="alert alert-info">
+        <div class="alert-icon">ℹ️</div>
+        <div><b>Allenes:</b> Cummulated dienes can be optically active without chiral C (axial chirality)<br>
+        <b>Biphenyls:</b> Restricted rotation due to bulky groups → axial chirality (atropisomerism)</div>
+      </div>
+    </div>
+
+    <div class="card card-b3">
+      <div class="card-title" style="color:var(--accent3)">🌀 Conformational Isomerism</div>
+      <ul class="notes">
+        <li>Condition: ≥ 3 continuous single bonds (σ bonds)</li>
+        <li>Newman projection: front C = dot, back C = circle</li>
+      </ul>
+      <div class="mini-head" style="color:var(--accent3)">Stability order (Ethane)</div>
+      <div class="chain"><span class="chain-item">Staggered</span><span class="chain-sep">&gt;</span><span class="chain-item">Gauche</span><span class="chain-sep">&gt;</span><span class="chain-item">Eclipsed</span></div>
+      <div class="mini-head" style="color:var(--accent3)">n-Butane</div>
+      <div class="chain"><span class="chain-item">Anti-staggered</span><span class="chain-sep">&gt;</span><span class="chain-item">Gauche staggered</span><span class="chain-sep">&gt;</span><span class="chain-item">Partly eclipsed</span><span class="chain-sep">&gt;</span><span class="chain-item">Fully eclipsed</span></div>
+      <ul class="notes" style="margin-top:6px">
+        <li>Cyclohexane: chair (most stable) &gt; boat &gt; twist boat</li>
+        <li>Axial vs equatorial: equatorial substituent preferred (less steric strain)</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!-- PART XII BANNER -->
+<!-- ══════════════════════════════════════════════════════════════ -->
+<div class="part-banner part-xii" style="margin-top:40px">📗 CLASS XII – Functional Group Chemistry</div>
+
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!-- SECTION 4: HALOALKANES & HALOARENES -->
+<!-- ══════════════════════════════════════════════════════════════ -->
+<div id="haloalkane">
+  <div class="sec-header">
+    <div class="sec-icon" style="background:rgba(56,189,248,0.12);color:var(--accent)">🧪</div>
+    <div class="sec-title" style="color:var(--accent)">4. HALOALKANES & HALOARENES</div>
+    <div class="sec-tag" style="background:rgba(56,189,248,0.1);color:var(--accent);border:1px solid rgba(56,189,248,0.2)">~3 Qs/paper</div>
+  </div>
+
+  <div class="card card-b4">
+    <div class="card-title" style="color:var(--accent)">⚔️ SN1 vs SN2 – Complete Comparison</div>
+    <div class="tbl-wrap">
+      <table>
+        <tr><th>Feature</th><th>SN1</th><th>SN2</th></tr>
+        <tr><td>Rate</td><td>k[RX]  → 1st order</td><td>k[RX][Nu] → 2nd order</td></tr>
+        <tr><td>Intermediate</td><td>Carbocation (flat, sp²)</td><td>No intermediate (transition state)</td></tr>
+        <tr><td>Solvent</td><td>Polar protic (H₂O, ROH)</td><td>Polar aprotic (DMSO, DMF, acetone)</td></tr>
+        <tr><td>Stereochemistry</td><td>Partial racemisation</td><td>Walden inversion (100% inversion)</td></tr>
+        <tr><td>Substrate</td><td>3° &gt; 2° &gt; 1°; benzyl, allyl</td><td>CH₃X &gt; 1° &gt; 2°; benzyl, allyl</td></tr>
+        <tr><td>Nucleophile</td><td>Weak Nu (H₂O, ROH)</td><td>Strong Nu (OH⁻, CN⁻, SH⁻, I⁻)</td></tr>
+        <tr><td>Rearrangement</td><td>Yes (via carbocation)</td><td>No</td></tr>
+        <tr><td>Does NOT occur at</td><td>Vinyl, aryl halide; Bredt's rule violation</td><td>3° alkyl, vinyl, aryl, neopentyl halide</td></tr>
+      </table>
+    </div>
+    <div class="alert alert-warn">
+      <div class="alert-icon">⚠️</div>
+      <div>Neither SN1 nor SN2 occurs at sp² hybridised carbon (vinyl/aryl halide) under normal conditions.<br>
+      Benzyl and allyl halides undergo BOTH SN1 and SN2.<br>
+      2° alkyl: SN1 (weak Nu, PPS) or SN2 (strong Nu, PAS)</div>
+    </div>
+  </div>
+
+  <div class="grid" style="margin-top:13px">
+    <div class="card card-b4">
+      <div class="card-title" style="color:var(--accent)">📈 Nucleophilicity Rules</div>
+      <ul class="notes">
+        <li>In period (same row): NS ∝ 1/EN → F⁻ &lt; Cl⁻ &lt; Br⁻ &lt; I⁻</li>
+        <li>In group (PPS = polar protic solvent): NS ∝ size (better solvation of small ions) → I⁻ &gt; Br⁻ &gt; Cl⁻ &gt; F⁻</li>
+        <li>In group (PAS = polar aprotic): NS ∝ 1/size → F⁻ &gt; Cl⁻ &gt; Br⁻ &gt; I⁻</li>
+        <li>Negative charge &gt; neutral nucleophile</li>
+        <li>Softer base = better nucleophile in PPS</li>
+        <li>NS ∝ 1/(stability of anion)</li>
+      </ul>
+      <div class="alert alert-tip">
+        <div class="alert-icon">💡</div>
+        <div>Leaving group ability ∝ stability of anion: I⁻ &gt; Br⁻ &gt; Cl⁻ &gt; F⁻<br>
+        OH⁻ and NH₂⁻ = bad LG; convert with H⁺ (→ H₂O) or HNO₂ (→ N₂) to make good LG</div>
+      </div>
+    </div>
+
+    <div class="card card-b4">
+      <div class="card-title" style="color:var(--accent)">🏛️ Haloarenes – SNAr</div>
+      <ul class="notes">
+        <li>Aryl halides are LESS reactive than alkyl halides (C-X has partial double bond character, sp² C)</li>
+        <li>SNAr mechanism: Addition-Elimination (carbanion intermediate)</li>
+        <li>Rate ∝ stability of carbanion intermediate</li>
+        <li>EWG at ortho/para to LG → activates SNAr (stabilises carbanion)</li>
+        <li>Cl₂ (one NO₂ at o/p) → needs 368K; Cl₂ (two NO₂) → needs 453K warm</li>
+      </ul>
+      <div class="rxn">PhCl + NaOH <span class="rxn-arrow">→(623K, 300atm)</span> <span class="rxn-prod">PhOH (Dow's process)</span></div>
+      <div class="alert alert-tip">
+        <div class="alert-icon">💡</div>
+        <div>ESR in ArX: ortho/para to X (halogens are deactivating but o/p directing because −I &gt; +M)</div>
+      </div>
+    </div>
+
+    <div class="card card-b4">
+      <div class="card-title" style="color:var(--accent)">📝 Important Polyhalogen Compounds</div>
+      <ul class="notes">
+        <li><b>CHCl₃ (Chloroform):</b> stored in dark bottles with EtOH (inhibits phosgene formation)</li>
+        <li>CHCl₃ + O₂ (light) → COCl₂ (phosgene, toxic)</li>
+        <li>Carbylamine test: 1° amine + CHCl₃ + KOH → isocyanide (foul smell)</li>
+        <li><b>CCl₄:</b> fire extinguisher (pyrene); cannot be hydrolysed (no vacant d-orbital on C)</li>
+        <li><b>DDT:</b> p,p'-dichlorodiphenyltrichloroethane; insecticide; fat soluble</li>
+        <li>Freons: CCl₂F₂, CCl₃F – refrigerants (deplete ozone)</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Elimination -->
+  <div class="card card-b4" style="margin-top:13px">
+    <div class="card-title" style="color:var(--accent)">→ Elimination Reactions</div>
+    <div class="two-col">
+      <div>
+        <ul class="notes">
+          <li>Dehydrohalogenation: RX + alc. KOH → alkene + HX</li>
+          <li>Saytzeff's rule: major product = more substituted alkene (more stable)</li>
+          <li>Rate of E2: Δ rate order: 3° &gt; 2° &gt; 1°</li>
+          <li>Rate of dehydrohalogenation: RI &gt; RBr &gt; RCl &gt; RF</li>
+        </ul>
+      </div>
+      <div>
+        <ul class="notes">
+          <li>Dehydration of alcohol (conc. H₂SO₄): also Saytzeff's major product</li>
+          <li>Rate of dehydration: 3° &gt; 2° &gt; 1° alcohol</li>
+          <li>Lucas test: 3° → immediate turbidity; 2° → turbidity after ~5 min; 1° → no turbidity (ZnCl₂/conc. HCl)</li>
+          <li>Cis-dihalide undergoes dehalogenation (Zn) → alkene (anti elimination)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!-- SECTION 5: ALCOHOL, PHENOL, ETHER -->
+<!-- ══════════════════════════════════════════════════════════════ -->
+<div id="apo">
+  <div class="sec-header">
+    <div class="sec-icon" style="background:rgba(244,114,182,0.12);color:var(--accent5)">🍺</div>
+    <div class="sec-title" style="color:var(--accent5)">5. ALCOHOL, PHENOL & ETHER</div>
+    <div class="sec-tag" style="background:rgba(244,114,182,0.1);color:var(--accent5);border:1px solid rgba(244,114,182,0.2)">~3 Qs/paper</div>
+  </div>
+
+  <div class="grid">
+    <!-- Alcohol reactions -->
+    <div class="card card-b5">
+      <div class="card-title" style="color:var(--accent5)">🍷 Alcohol – Key Reactions</div>
+      <div class="flow">
+        <div class="flow-title">Conversions</div>
+        <div class="flow-row"><div class="flow-reagent">HBr (conc.)</div><div class="flow-prod">R-Br (SN1 for 3°/2°; SN2 for CH₃OH & 1°)</div></div>
+        <div class="flow-row"><div class="flow-reagent">SOCl₂ / pyridine</div><div class="flow-prod">R-Cl (retention of configuration)</div></div>
+        <div class="flow-row"><div class="flow-reagent">PCl₅, PCl₃, PBr₃</div><div class="flow-prod">R-Cl or R-Br</div></div>
+        <div class="flow-row"><div class="flow-reagent">Conc. H₂SO₄, 140°C</div><div class="flow-prod">Ether (R-O-R) [intermolecular dehydration]</div></div>
+        <div class="flow-row"><div class="flow-reagent">Conc. H₂SO₄, 170°C</div><div class="flow-prod">Alkene [intramolecular dehydration]</div></div>
+      </div>
+      <div class="mini-head" style="color:var(--accent5)">Oxidation of Alcohols</div>
+      <div class="tbl-wrap">
+        <table>
+          <tr><th>Alcohol</th><th>Strong OA (KMnO₄, K₂Cr₂O₇)</th><th>Mild OA (PCC, PDC, Cu/300°C)</th></tr>
+          <tr><td>1° (RCH₂OH)</td><td>RCOOH</td><td>RCHO</td></tr>
+          <tr><td>2° (R₂CHOH)</td><td>R₂C=O (ketone)</td><td>R₂C=O (ketone)</td></tr>
+          <tr><td>3° (R₃COH)</td><td>No reaction (normal)</td><td>No reaction (Cu/300°C → mild dehydration)</td></tr>
+        </table>
+      </div>
+      <ul class="notes" style="margin-top:6px">
+        <li>HIO₄ (periodic acid): cleaves vicinal diols (adj. OH groups) → 2 carbonyl compounds</li>
+        <li>CH₃OH (Wood spirit): ZnO-Cr₂O₃, CO+2H₂ → methanol</li>
+        <li>C₂H₅OH (Absolute alcohol): sugar → yeast/zymase → ethanol</li>
+      </ul>
+    </div>
+
+    <!-- Phenol reactions -->
+    <div class="card card-b5">
+      <div class="card-title" style="color:var(--accent5)">🌸 Phenol – Key Reactions</div>
+      <div class="flow">
+        <div class="flow-title">ESR in Phenol (OH = strong o/p director)</div>
+        <div class="flow-row"><div class="flow-reagent">Br₂/H₂O</div><div class="flow-prod">2,4,6-tribromophenol (white ppt) – used as test for phenol</div></div>
+        <div class="flow-row"><div class="flow-reagent">Br₂/CS₂ or CCl₄</div><div class="flow-prod">o- and p-bromophenol</div></div>
+        <div class="flow-row"><div class="flow-reagent">Dil. HNO₃</div><div class="flow-prod">o- + p-nitrophenol</div></div>
+        <div class="flow-row"><div class="flow-reagent">Conc. HNO₃/H₂SO₄</div><div class="flow-prod">Picric acid (2,4,6-trinitrophenol) + oxidised products</div></div>
+        <div class="flow-row"><div class="flow-reagent">Reimer-Tiemann: CHCl₃/NaOH</div><div class="flow-prod">Salicylaldehyde (o-hydroxybenzaldehyde) – major</div></div>
+        <div class="flow-row"><div class="flow-reagent">Kolbe-Schmitt: CO₂/NaOH, 125°C, 5atm</div><div class="flow-prod">Salicylic acid (o-hydroxybenzoic acid)</div></div>
+        <div class="flow-row"><div class="flow-reagent">Coupling with ArN₂⁺ (pH 10-11)</div><div class="flow-prod">p-Hydroxyazobenzene (orange dye)</div></div>
+        <div class="flow-row"><div class="flow-reagent">Na₂Cr₂O₇/H₂SO₄</div><div class="flow-prod">p-benzoquinone</div></div>
+        <div class="flow-row"><div class="flow-reagent">Zn dust</div><div class="flow-prod">Benzene (reduction)</div></div>
+        <div class="flow-row"><div class="flow-reagent">FeCl₃ (neutral)</div><div class="flow-prod">Violet colour (test for phenol)</div></div>
+      </div>
+      <div class="mini-head" style="color:var(--accent5)">Preparation of Phenol</div>
+      <ul class="notes">
+        <li>Dow process: PhCl + NaOH → (623K, 300atm) → PhOH</li>
+        <li>Cumene process: PhCH(CH₃)₂ + O₂ → cumene hydroperoxide → PhOH + acetone (industrial)</li>
+        <li>From benzene sulphonic acid: SO₃H + NaOH(350°C) → ONa → H⁺ → PhOH</li>
+        <li>From diazonium salt: PhN₂⁺Cl⁻ + H₂O → PhOH + N₂ + HCl</li>
+      </ul>
+    </div>
+
+    <!-- Ether reactions -->
+    <div class="card card-b5">
+      <div class="card-title" style="color:var(--accent5)">🔮 Ether – Cleavage Reactions</div>
+      <ul class="notes">
+        <li>Cleavage by conc. HX: (Ziegler's method); HI &gt; HBr &gt; HCl</li>
+        <li>Less branched side cleaved (SN2 for 1° and 2°; SN1 for 3°)</li>
+        <li>For mixed ether: small or primary alkyl group leaves as halide (SN2)</li>
+        <li>Aryl ethers: PhOR + excess HI → PhOH + RI (Ph-O bond not cleaved by SN2)</li>
+      </ul>
+      <div class="rxn">R-O-R' + HI <span class="rxn-arrow">→</span> <span class="rxn-prod">R-I + R'-OH (then R'-OH + HI → R'-I excess)</span></div>
+      <div class="mini-head" style="color:var(--accent5)">Preparation of Ether</div>
+      <ul class="notes">
+        <li><b>Williamson Ether Synthesis:</b> RX (1° only, SN2) + R'ONa → R-O-R'</li>
+        <li><b>Dehydration:</b> 2 ROH + H₂SO₄ → 140°C → R-O-R (only for symmetrical ether from 1° alcohol)</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- BP/Acidity -->
+  <div class="card card-b5" style="margin-top:13px">
+    <div class="card-title" style="color:var(--accent5)">📊 Boiling Point & Acidity Comparison</div>
+    <div class="two-col">
+      <div>
+        <div class="mini-head" style="color:var(--accent5)">BP order (similar MW)</div>
+        <div class="chain"><span class="chain-item">RCOOH</span><span class="chain-sep">&gt;</span><span class="chain-item">ROH</span><span class="chain-sep">&gt;</span><span class="chain-item">RCOR'</span><span class="chain-sep">&gt;</span><span class="chain-item">RCHO</span><span class="chain-sep">&gt;</span><span class="chain-item">ROR'</span><span class="chain-sep">&gt;</span><span class="chain-item">RH</span></div>
+        <ul class="notes" style="margin-top:6px">
+          <li>Diol &gt; monoalcohol (more H-bonds)</li>
+          <li>n-alcohol &gt; branched alcohol (surface area)</li>
+          <li>o-nitrophenol BP &lt; p-nitrophenol (intramolecular H-bond)</li>
+        </ul>
+      </div>
+      <div>
+        <div class="mini-head" style="color:var(--accent5)">Acidity order</div>
+        <div class="chain"><span class="chain-item">RCOOH</span><span class="chain-sep">&gt;</span><span class="chain-item">PhOH</span><span class="chain-sep">&gt;</span><span class="chain-item">H₂O</span><span class="chain-sep">&gt;</span><span class="chain-item">ROH</span></div>
+        <ul class="notes" style="margin-top:6px">
+          <li>EWG on phenol ring → ↑ acidity (ortho/para effect)</li>
+          <li>p-nitrophenol &gt; o-nitrophenol &gt; m-nitrophenol &gt; phenol</li>
+          <li>EDG on phenol ring → ↓ acidity</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!-- SECTION 6: ALDEHYDE, KETONE & CARBOXYLIC ACIDS -->
+<!-- ══════════════════════════════════════════════════════════════ -->
+<div id="aldket">
+  <div class="sec-header">
+    <div class="sec-icon" style="background:rgba(250,204,21,0.12);color:var(--accent6)">⚗️</div>
+    <div class="sec-title" style="color:var(--accent6)">6. ALDEHYDE, KETONE & CARBOXYLIC ACIDS</div>
+    <div class="sec-tag" style="background:rgba(250,204,21,0.1);color:var(--accent6);border:1px solid rgba(250,204,21,0.2)">~4 Qs/paper</div>
+  </div>
+
+  <!-- NAR table -->
+  <div class="card card-b6">
+    <div class="card-title" style="color:var(--accent6)">⬇️ Nucleophilic Addition Reactions (NAR) of Aldehydes & Ketones</div>
+    <div class="tbl-wrap">
+      <table>
+        <tr><th>Reagent (Nu)</th><th>Product</th><th>Note</th></tr>
+        <tr><td>HCN (NaCN/HCl)</td><td>Cyanohydrin (α-hydroxynitrile)</td><td>RCHO + HCN → RCH(OH)CN; used to increase C chain</td></tr>
+        <tr><td>RNH₂ (1° amine)</td><td>Imine (Schiff base, C=N-R)</td><td>Condensation; removal of H₂O</td></tr>
+        <tr><td>NH₂OH (Hydroxylamine)</td><td>Oxime (C=N-OH)</td><td>2,4-DNP derivative for identification</td></tr>
+        <tr><td>NH₂-NH₂ (Hydrazine)</td><td>Hydrazone (C=N-NH₂)</td><td>Condensation reaction</td></tr>
+        <tr><td>2,4-DNP (Brady's reagent)</td><td>Yellow/orange ppt (2,4-dinitrophenylhydrazone)</td><td>Test for C=O compounds</td></tr>
+        <tr><td>NaHSO₃ (sodium bisulphite)</td><td>Bisulphite addition product</td><td>Only HCHO, RCHO, methyl ketone CH₃COR</td></tr>
+        <tr><td>ROH (excess, acid cat.)</td><td>Acetal (R₂C(OR')₂) from RCHO; Ketal from ketone</td><td>Protective group for carbonyl</td></tr>
+        <tr><td>Grignard (RMgX)</td><td>1° alcohol (HCHO), 2° alcohol (RCHO), 3° alcohol (ketone)</td><td>Very important preparation method</td></tr>
+        <tr><td>LiAlH₄ / NaBH₄</td><td>1° alcohol (RCHO), 2° alcohol (R₂CO)</td><td>NaBH₄ milder, doesn't reduce ester/acid</td></tr>
+      </table>
+    </div>
+    <div class="alert alert-warn">
+      <div class="alert-icon">⚠️</div>
+      <div><b>NAR rate:</b> HCHO &gt; RCHO &gt; RCOR' (electrophilicity & steric hindrance)<br>
+      Aldehyde &gt; Ketone (always) | EWG on C=O → ↑ NAR rate | EDG → ↓ rate</div>
+    </div>
+  </div>
+
+  <!-- Aldol + Cannizzaro + Special -->
+  <div class="grid" style="margin-top:13px">
+    <div class="card card-b6">
+      <div class="card-title" style="color:var(--accent6)">🔗 Aldol & Related Reactions</div>
+      <ul class="notes">
+        <li><b>Aldol addition:</b> requires 1 α-H; dil. NaOH/dil. acid → β-hydroxyaldehyde/ketone</li>
+        <li><b>Aldol condensation:</b> requires 2 α-H; → α,β-unsaturated carbonyl (remove H₂O from β-hydroxy product)</li>
+        <li><b>Cross aldol:</b> 2 different carbonyl compounds; use excess HCHO (no α-H) as partner</li>
+        <li><b>Cannizzaro reaction:</b> Non-enolisable RCHO (no α-H) + conc. NaOH → alcohol + salt (disproportionation); HCHO, PhCHO</li>
+        <li><b>Tollen's reagent:</b> [Ag(NH₃)₂]⁺ + RCHO → Ag mirror + RCOOH (only aldehydes)</li>
+        <li><b>Fehling's solution:</b> Cu²⁺ (blue) → Cu₂O (red ppt); only aliphatic aldehydes; ketones don't react</li>
+        <li><b>Schiff's reagent:</b> fuchsin + SO₂ → pink/red with RCHO (not ketone)</li>
+      </ul>
+    </div>
+
+    <div class="card card-b6">
+      <div class="card-title" style="color:var(--accent6)">🟡 Iodoform Test (Haloform Reaction)</div>
+      <div class="formula-y">Positive iodoform test: CH₃COR (methyl ketone) + I₂/NaOH → CHI₃ (yellow ppt) + RCOONa</div>
+      <div class="alert alert-imp">
+        <div class="alert-icon">🔴</div>
+        <div>Also gives positive test: CH₃CHO, C₂H₅OH, and any compound that oxidises to CH₃CO- group under these conditions (e.g. CH₃CHOH-R → CH₃COR).<br>
+        DOES NOT work for: other ketones, primary/tertiary alcohols (unless they can be oxidised to methyl ketone)</div>
+      </div>
+      <div class="mini-head" style="color:var(--accent6)">Key identification tests</div>
+      <ul class="notes">
+        <li><b>Tollens (silver mirror):</b> only RCHO</li>
+        <li><b>Fehling's (red ppt):</b> only aliphatic RCHO</li>
+        <li><b>2,4-DNP (yellow ppt):</b> any C=O compound</li>
+        <li><b>NaHSO₃ adduct:</b> HCHO, RCHO, CH₃COR only</li>
+        <li><b>Schiff's (pink):</b> only RCHO</li>
+      </ul>
+    </div>
+
+    <div class="card card-b6">
+      <div class="card-title" style="color:var(--accent6)">⚗️ Named Reactions – Aldehydes/Ketones</div>
+      <ul class="notes">
+        <li><b>Rosenmund:</b> RCOCl + H₂ → (Pd/BaSO₄, poisoned) → RCHO</li>
+        <li><b>Stephen's reduction:</b> RCN + SnCl₂/HCl → RCHO (via imine)</li>
+        <li><b>DIBAL-H:</b> Ester → RCHO (at −78°C); CN → RCHO</li>
+        <li><b>Etard reaction:</b> ArCH₃ + CrO₂Cl₂ → ArCHO</li>
+        <li><b>Gattermann-Koch:</b> Benzene + CO/HCl + AlCl₃/CuCl → PhCHO</li>
+        <li><b>Gattermann aldehyde:</b> ArH + HCN + AlCl₃ → ArCHO</li>
+        <li><b>Clemmensen:</b> C=O + Zn-Hg/HCl → CH₂ (acidic medium)</li>
+        <li><b>Wolff-Kishner:</b> C=O + NH₂NH₂/KOH → CH₂ (basic medium)</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Carboxylic Acids -->
+  <div class="card card-b6" style="margin-top:13px">
+    <div class="card-title" style="color:var(--accent6)">🧪 Carboxylic Acid Derivatives – Reactivity & Reactions</div>
+    <div class="two-col">
+      <div>
+        <div class="mini-head" style="color:var(--accent6)">Reactivity towards NSR (nucleophilic substitution)</div>
+        <div class="chain"><span class="chain-item">Acid chloride</span><span class="chain-sep">&gt;</span><span class="chain-item">Anhydride</span><span class="chain-sep">&gt;</span><span class="chain-item">Ester</span><span class="chain-sep">&gt;</span><span class="chain-item">Amide</span></div>
+        <div class="flow" style="margin-top:10px">
+          <div class="flow-title">Reactions of CH₃COCl (Acetyl chloride)</div>
+          <div class="flow-row"><div class="flow-reagent">NaOH / H₂O</div><div class="flow-prod">CH₃COONa + HCl</div></div>
+          <div class="flow-row"><div class="flow-reagent">C₂H₅ONa</div><div class="flow-prod">CH₃COOC₂H₅ (ester)</div></div>
+          <div class="flow-row"><div class="flow-reagent">NH₃</div><div class="flow-prod">CH₃CONH₂ (amide)</div></div>
+          <div class="flow-row"><div class="flow-reagent">CH₃MgBr (excess)</div><div class="flow-prod">CH₃COCH₃ (ketone) → 3° alcohol</div></div>
+          <div class="flow-row"><div class="flow-reagent">R₂Cd (dialkyl cadmium)</div><div class="flow-prod">Ketone (stops at ketone stage!)</div></div>
+        </div>
+      </div>
+      <div>
+        <div class="mini-head" style="color:var(--accent6)">Carboxylic Acid reactions</div>
+        <div class="flow">
+          <div class="flow-row"><div class="flow-reagent">P₂O₅</div><div class="flow-prod">Anhydride</div></div>
+          <div class="flow-row"><div class="flow-reagent">SOCl₂ / PCl₃/PCl₅</div><div class="flow-prod">Acid chloride</div></div>
+          <div class="flow-row"><div class="flow-reagent">NH₃, then heat</div><div class="flow-prod">Amide (via ammonium salt)</div></div>
+          <div class="flow-row"><div class="flow-reagent">ROH / H⁺</div><div class="flow-prod">Ester (Fischer esterification)</div></div>
+          <div class="flow-row"><div class="flow-reagent">NaOH + CaO (Δ)</div><div class="flow-prod">R-H (decarboxylation)</div></div>
+          <div class="flow-row"><div class="flow-reagent">LiAlH₄</div><div class="flow-prod">Primary alcohol</div></div>
+          <div class="flow-row"><div class="flow-reagent">Red P + X₂ (HVZ)</div><div class="flow-prod">α-halo acid (Hell-Volhard-Zelinsky)</div></div>
+        </div>
+        <div class="alert alert-tip" style="margin-top:8px">
+          <div class="alert-icon">💡</div>
+          <div><b>Schotten-Baumann:</b> Acetylation/Benzoylation of ROH, PhOH, RNH₂, PhNH₂ using acid chloride or anhydride + base<br>
+          Aspirin = salicylic acid + Ac₂O; Acetanilide = aniline + Ac₂O</div>
+        </div>
+      </div>
+    </div>
+    <div class="mini-head" style="color:var(--accent6); margin-top:10px">Reducing agents comparison</div>
+    <div class="tbl-wrap">
+      <table>
+        <tr><th>Reagent</th><th>Reduces</th><th>Does NOT reduce</th></tr>
+        <tr><td>LiAlH₄ (LAH)</td><td>All C=O, C≡N, C-NO₂, ester, acid → primary alcohol; amide → amine; imide → amine</td><td>C=C, C≡C</td></tr>
+        <tr><td>NaBH₄</td><td>RCHO, R₂CO → alcohol</td><td>Ester, acid, C=C, NO₂, CN</td></tr>
+        <tr><td>DIBAL-H</td><td>Ester, CN → RCHO (−78°C)</td><td>Very selective</td></tr>
+        <tr><td>H₂/Pd (catalytic)</td><td>C=C, C≡C, NO₂, RCHO, R₂CO</td><td>Carboxylic acid</td></tr>
+        <tr><td>Red P + HI</td><td>C-OH → C-H (deep reduction)</td><td>–</td></tr>
+        <tr><td>Na/EtOH</td><td>Ester → alcohol (Bouveault-Blanc); CN → RNH₂ (Mendius)</td><td>–</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!-- SECTION 7: AMINES -->
+<!-- ══════════════════════════════════════════════════════════════ -->
+<div id="amines">
+  <div class="sec-header">
+    <div class="sec-icon" style="background:rgba(167,139,250,0.12);color:var(--accent7)">💜</div>
+    <div class="sec-title" style="color:var(--accent7)">7. AMINES & DIAZONIUM SALTS</div>
+    <div class="sec-tag" style="background:rgba(167,139,250,0.1);color:var(--accent7);border:1px solid rgba(167,139,250,0.2)">~3 Qs/paper</div>
+  </div>
+
+  <div class="grid">
+    <div class="card card-b7">
+      <div class="card-title" style="color:var(--accent7)">🏭 Preparation of Amines</div>
+      <ul class="notes">
+        <li><b>Ammonolysis of RX:</b> RX + NH₃ → 1°, 2°, 3° amine + quat. ammonium salt; Hofmann ammonolysis (excess RX → quat. salt)</li>
+        <li><b>Reduction of RCN:</b> LiAlH₄ or Na/EtOH → RCH₂NH₂ (1° amine)</li>
+        <li><b>Reduction of amide:</b> LiAlH₄ → amine</li>
+        <li><b>Reduction of nitro:</b> Sn/HCl or Fe/HCl or H₂/Pd → RNH₂</li>
+        <li><b>Reduction of isocyanide:</b> RNC + LiAlH₄ → RNHCH₃ (2° amine)</li>
+        <li><b>Gabriel phthalimide:</b> only 1° aliphatic amine (aromatic amines NOT possible)</li>
+        <li><b>Hoffmann bromamide degradation:</b> RCONH₂ + Br₂ + NaOH → RNH₂ (loses one C)</li>
+      </ul>
+    </div>
+
+    <div class="card card-b7">
+      <div class="card-title" style="color:var(--accent7)">⚡ Basicity of Amines</div>
+      <div class="tbl-wrap">
+        <table>
+          <tr><th>Order</th><th>Type</th><th>Reason</th></tr>
+          <tr><td>Gas phase/non-polar</td><td>3° &gt; 2° &gt; 1° &gt; NH₃</td><td>+I effect only</td></tr>
+          <tr><td>Aqueous</td><td>2° &gt; 1° &gt; 3° &gt; NH₃</td><td>+I + solvation + steric</td></tr>
+          <tr><td>Aromatic vs aliphatic</td><td>aliphatic &gt; NH₃ &gt; aniline</td><td>resonance in aniline delocalises LP</td></tr>
+        </table>
+      </div>
+      <ul class="notes" style="margin-top:6px">
+        <li>Aniline &lt; N-methylaniline &lt; N,N-dimethylaniline (in aqueous)</li>
+        <li>Amide (RCONH₂) very weak base (LP on N conjugated with C=O)</li>
+        <li>Pyrrole = least basic aromatic amine (LP in aromatic sextet)</li>
+        <li>Pyridine &gt; aniline (N-lone pair not in ring for pyridine)</li>
+      </ul>
+    </div>
+
+    <div class="card card-b7">
+      <div class="card-title" style="color:var(--accent7)">🧪 Chemical Tests for Amines</div>
+      <ul class="notes">
+        <li><b>Hoffmann carbylamine test:</b> 1° amine + CHCl₃ + KOH → R-NC (isocyanide, foul smell) [ONLY 1° amine]</li>
+        <li><b>Hoffmann mustard oil test:</b> 1° amine + CS₂ + HgCl₂ → RNCS (smell of mustard)</li>
+        <li><b>Hinsberg test:</b> + PhSO₂Cl →<br>
+          • 1° amine: sulphonamide (soluble in NaOH – has N-H)<br>
+          • 2° amine: sulphonamide (insoluble in NaOH – no N-H)<br>
+          • 3° amine: no reaction (forms salt, soluble in acid)</li>
+      </ul>
+      <div class="mini-head" style="color:var(--accent7)">Reaction with HNO₂ (NaNO₂/HCl)</div>
+      <ul class="notes">
+        <li>1° aliphatic amine → diazonium salt (unstable) → ROH + N₂↑ + alkene</li>
+        <li>1° aromatic amine → stable diazonium salt (at 0-5°C)</li>
+        <li>2° amine → N-nitroso compound (yellow oil)</li>
+        <li>3° amine → no reaction (forms salt)</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Diazonium Salts -->
+  <div class="card card-b7" style="margin-top:13px">
+    <div class="card-title" style="color:var(--accent7)">⚡ Benzene Diazonium Chloride (BDC) – Reactions</div>
+    <div class="two-col">
+      <div>
+        <div class="mini-head" style="color:var(--accent7)">Sandmeyer's Reaction (Cu salt)</div>
+        <div class="flow">
+          <div class="flow-row"><div class="flow-reagent">CuCl / HCl</div><div class="flow-prod">ArCl</div></div>
+          <div class="flow-row"><div class="flow-reagent">CuBr / HBr</div><div class="flow-prod">ArBr</div></div>
+          <div class="flow-row"><div class="flow-reagent">CuCN / KCN</div><div class="flow-prod">ArCN</div></div>
+        </div>
+        <div class="mini-head" style="color:var(--accent7)">Balz-Schiemann</div>
+        <div class="rxn">ArN₂⁺ + HBF₄ → ArN₂BF₄ →(heat)→ <span class="rxn-prod">ArF</span></div>
+        <div class="mini-head" style="color:var(--accent7)">Gattermann (without Cu salt)</div>
+        <div class="rxn">ArN₂⁺ + Cu/HCl → ArCl<br>ArN₂⁺ + Cu/HBr → ArBr</div>
+      </div>
+      <div>
+        <div class="mini-head" style="color:var(--accent7)">Other Reactions of BDC</div>
+        <div class="flow">
+          <div class="flow-row"><div class="flow-reagent">H₃PO₂ / H₂O</div><div class="flow-prod">ArH (deamination)</div></div>
+          <div class="flow-row"><div class="flow-reagent">KI</div><div class="flow-prod">ArI (Iodine is exception, no Cu needed)</div></div>
+          <div class="flow-row"><div class="flow-reagent">H₂O / H⁺</div><div class="flow-prod">ArOH (phenol)</div></div>
+          <div class="flow-row"><div class="flow-reagent">ArH with -OH/-NH₂ (pH 5-6 or 10-11)</div><div class="flow-prod">Azo dye (coupling, ESR)</div></div>
+          <div class="flow-row"><div class="flow-reagent">HBF₄ then heat</div><div class="flow-prod">ArF (Balz-Schiemann)</div></div>
+        </div>
+        <div class="alert alert-imp">
+          <div class="alert-icon">🔴</div>
+          <div>Coupling with phenol: pH 9-10 | Coupling with aniline: pH 5-6<br>
+          Aniline CANNOT undergo Friedel-Crafts (forms complex with AlCl₃)</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Aniline ESR -->
+  <div class="card card-b7" style="margin-top:13px">
+    <div class="card-title" style="color:var(--accent7)">🔬 Electrophilic Substitution in Aniline</div>
+    <div class="grid-3">
+      <div>
+        <ul class="notes">
+          <li>NH₂ = strong o/p director; very activating</li>
+          <li>Br₂/H₂O → 2,4,6-tribromoaniline (white ppt) directly</li>
+          <li>Br₂/CS₂ or CCl₄ → mono-bromo product</li>
+        </ul>
+      </div>
+      <div>
+        <ul class="notes">
+          <li>For mono-bromination: protect NH₂ with acetylation (Ac₂O/pyridine → acetanilide) → Br₂ → then hydrolyse</li>
+          <li>Nitration: conc. HNO₃ + H₂SO₄ protonates NH₂ → NH₃⁺ (meta director) → p-nitroaniline 51%, m-nitroaniline 47%, o- 2%</li>
+        </ul>
+      </div>
+      <div>
+        <ul class="notes">
+          <li>Sulphonation: PhNH₂ + H₂SO₄ → anilinium hydrogen sulphate → 453-473K → sulphanilic acid (p-aminobenzenesulphonic acid)</li>
+          <li>Sulphanilic acid = zwitter ion</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!-- SECTION 8: BIOMOLECULES -->
+<!-- ══════════════════════════════════════════════════════════════ -->
+<div id="bio">
+  <div class="sec-header">
+    <div class="sec-icon" style="background:rgba(74,222,128,0.12);color:var(--green)">🧬</div>
+    <div class="sec-title" style="color:var(--green)">8. BIOMOLECULES</div>
+    <div class="sec-tag" style="background:rgba(74,222,128,0.1);color:var(--green);border:1px solid rgba(74,222,128,0.2)">~2 Qs/paper</div>
+  </div>
+
+  <div class="grid">
+    <div class="card card-b8">
+      <div class="card-title" style="color:var(--green)">🍬 Carbohydrates</div>
+      <div class="tbl-wrap">
+        <table>
+          <tr><th>Type</th><th>Example</th><th>Key Facts</th></tr>
+          <tr><td>Monosaccharides</td><td>Glucose (C₆H₁₂O₆), Fructose</td><td>Cannot be hydrolysed further</td></tr>
+          <tr><td>Disaccharides</td><td>Sucrose, Maltose, Lactose</td><td>Hydrolyse to 2 monosaccharides</td></tr>
+          <tr><td>Polysaccharides</td><td>Starch, Cellulose, Glycogen</td><td>Hydrolyse to many monosaccharides</td></tr>
+        </table>
+      </div>
+      <div class="tbl-wrap" style="margin-top:8px">
+        <table>
+          <tr><th>Sugar</th><th>Components</th><th>Reducing?</th><th>Rotation</th></tr>
+          <tr><td>Glucose</td><td>–</td><td>Yes</td><td>Dextrorotatory (+)</td></tr>
+          <tr><td>Fructose</td><td>–</td><td>Yes</td><td>Levorotatory (−)</td></tr>
+          <tr><td>Sucrose</td><td>Glucose + Fructose</td><td>No</td><td>Dextro; inverted after hydrolysis</td></tr>
+          <tr><td>Maltose</td><td>Glucose + Glucose</td><td>Yes</td><td>–</td></tr>
+          <tr><td>Lactose</td><td>Glucose + Galactose</td><td>Yes</td><td>–</td></tr>
+          <tr><td>Starch</td><td>Amylose + Amylopectin</td><td>No</td><td>Turns I₂ blue</td></tr>
+          <tr><td>Cellulose</td><td>β-Glucose (1→4 links)</td><td>No</td><td>Structural in plants</td></tr>
+        </table>
+      </div>
+      <ul class="notes" style="margin-top:6px">
+        <li>Glucose open chain form: polyhydroxy aldehyde (CHO + 5 OH)</li>
+        <li>Fructose: polyhydroxy ketone (C2=O + 5 OH)</li>
+        <li>Glucose gives Tollens & Fehling test (reducing sugar)</li>
+        <li>Mutarotation: α-D-glucose ↔ β-D-glucose in solution (anomers at C1)</li>
+        <li>Invert sugar = equal mixture of glucose + fructose (from sucrose hydrolysis)</li>
+      </ul>
+    </div>
+
+    <div class="card card-b8">
+      <div class="card-title" style="color:var(--green)">🔬 Amino Acids & Proteins</div>
+      <ul class="notes">
+        <li>α-amino acids: NH₂ and COOH on same C (α-carbon)</li>
+        <li>Zwitter ion: NH₃⁺CH(R)COO⁻ (in neutral solution)</li>
+        <li>Isoelectric point (pI): pH at which amino acid has no net charge</li>
+        <li>Peptide bond: –CO–NH– formed between COOH and NH₂</li>
+        <li>Dipeptide: 2 AA; Tripeptide: 3 AA; Protein: many AAs</li>
+        <li>Essential AAs: cannot be synthesised by body; must be taken in diet</li>
+      </ul>
+      <div class="mini-head" style="color:var(--green)">Protein Structure</div>
+      <ul class="notes">
+        <li><b>1° structure:</b> sequence of AAs (peptide bonds)</li>
+        <li><b>2° structure:</b> α-helix or β-pleated sheet (H-bonds)</li>
+        <li><b>3° structure:</b> overall 3D shape (disulphide bonds, H-bonds, van der Waals)</li>
+        <li><b>4° structure:</b> multiple polypeptide chains (e.g. haemoglobin)</li>
+        <li>Denaturation: loss of 2°/3°/4° structure (not 1°); by heat, acid, heavy metals</li>
+      </ul>
+      <div class="alert alert-warn">
+        <div class="alert-icon">⚠️</div>
+        <div>Biuret test: Proteins + NaOH + CuSO₄ (dilute) → violet colour (≥2 peptide bonds)<br>
+        Ninhydrin test: α-amino acids → purple colour<br>
+        Millon's test: proteins containing tyrosine → red colour</div>
+      </div>
+    </div>
+
+    <div class="card card-b8">
+      <div class="card-title" style="color:var(--green)">🧪 Enzymes, Vitamins & Nucleic Acids</div>
+      <div class="mini-head" style="color:var(--green)">Enzymes</div>
+      <ul class="notes">
+        <li>Biological catalysts; protein in nature (except ribozymes = RNA)</li>
+        <li>Specificity: one enzyme catalyses one reaction</li>
+        <li>Active site: substrate binds here</li>
+        <li>Zymase (yeast): glucose → ethanol + CO₂</li>
+        <li>Invertase (yeast): sucrose → glucose + fructose</li>
+        <li>Optimum temp ~37°C; denatured at high temp</li>
+      </ul>
+      <div class="mini-head" style="color:var(--green)">Vitamins</div>
+      <div class="tbl-wrap">
+        <table>
+          <tr><th>Vitamin</th><th>Deficiency</th><th>Solubility</th></tr>
+          <tr><td>A</td><td>Night blindness, Xerophthalmia</td><td>Fat</td></tr>
+          <tr><td>B₁ (Thiamine)</td><td>Beriberi</td><td>Water</td></tr>
+          <tr><td>B₂ (Riboflavin)</td><td>Ariboflavinosis, Cheilosis</td><td>Water</td></tr>
+          <tr><td>B₁₂</td><td>Pernicious anaemia</td><td>Water</td></tr>
+          <tr><td>C (Ascorbic acid)</td><td>Scurvy</td><td>Water</td></tr>
+          <tr><td>D</td><td>Rickets (children), Osteomalacia (adults)</td><td>Fat</td></tr>
+          <tr><td>E</td><td>Sterility (reproductive issues)</td><td>Fat</td></tr>
+          <tr><td>K</td><td>Blood clotting failure</td><td>Fat</td></tr>
+        </table>
+      </div>
+      <div class="mini-head" style="color:var(--green)" style="margin-top:8px">Nucleic Acids (DNA/RNA)</div>
+      <ul class="notes">
+        <li>Nucleotide = nitrogenous base + sugar + phosphate</li>
+        <li>DNA: deoxyribose; double helix; A-T, G-C base pairing</li>
+        <li>RNA: ribose; single stranded; A-U, G-C pairing; mRNA, tRNA, rRNA</li>
+        <li>Purines: Adenine (A), Guanine (G) | Pyrimidines: Cytosine (C), Thymine (T/DNA), Uracil (U/RNA)</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Lipids + Qualitative Analysis -->
+  <div class="grid" style="margin-top:13px">
+    <div class="card card-b8">
+      <div class="card-title" style="color:var(--green)">🫙 Lipids</div>
+      <ul class="notes">
+        <li>Esters of long-chain fatty acids + glycerol</li>
+        <li>Saponification: fat + NaOH → soap + glycerol</li>
+        <li>Saturated fats: solid at room temp (animal fats)</li>
+        <li>Unsaturated fats: liquid at room temp (vegetable oils)</li>
+        <li>Hydrogenation of oils → vanaspati (partially hydrogenated)</li>
+        <li>HLB = hydrophilic-lipophilic balance</li>
+        <li>Micelle formation: soap in water (hydrophilic head out, hydrophobic tail in)</li>
+      </ul>
+    </div>
+
+    <div class="card card-b8">
+      <div class="card-title" style="color:var(--green)">🔬 Qualitative Analysis of Organic Compounds</div>
+      <div class="tbl-wrap">
+        <table>
+          <tr><th>Element</th><th>Detection</th></tr>
+          <tr><td>N</td><td>Lassaigne's test: NaCN (sodium fusion extract) + FeSO₄ + FeCl₃ → Prussian blue (Fe₄[Fe(CN)₆]₃)</td></tr>
+          <tr><td>S</td><td>Sodium fusion extract + Na₂[Fe(CN)₅NO] → violet colour; or H₂SO₄ → SO₂ (pungent)</td></tr>
+          <tr><td>Halogens (X)</td><td>Sodium fusion → NaX → + AgNO₃ → AgX precipitate (white/yellow/pale yellow)</td></tr>
+          <tr><td>N+S together</td><td>Extract boiled with conc. HNO₃ before halogen test</td></tr>
+          <tr><td>P</td><td>Fusion → Na₃PO₄ → + ammonium molybdate → yellow ppt</td></tr>
+        </table>
+      </div>
+      <div class="mini-head" style="color:var(--green)">Quantitative Analysis</div>
+      <ul class="notes">
+        <li>C & H: Liebig's method (combustion → CO₂ + H₂O weighed)</li>
+        <li>N: Dumas (N₂ vol.) or Kjeldahl (NH₃ → acid → back titration)</li>
+        <li>S: Carius method (combustion → BaSO₄ weighed)</li>
+        <li>Halogens: Carius method → AgX weighed</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!-- NAMED REACTIONS QUICK REFERENCE -->
+<!-- ══════════════════════════════════════════════════════════════ -->
+<div style="margin-top:36px">
+  <div class="sec-header" style="border-bottom-color:rgba(250,204,21,0.3)">
+    <div class="sec-icon" style="background:rgba(250,204,21,0.12);color:var(--accent6)">📋</div>
+    <div class="sec-title" style="color:var(--accent6)">NAMED REACTIONS – QUICK REFERENCE</div>
+    <div class="sec-tag" style="background:rgba(250,204,21,0.1);color:var(--accent6);border:1px solid rgba(250,204,21,0.2)">HIGH YIELD</div>
+  </div>
+
+  <div class="card card-b6">
+    <div class="tbl-wrap">
+      <table>
+        <tr><th>Reaction Name</th><th>Reactants</th><th>Product</th><th>Key Condition</th></tr>
+        <tr><td>Wurtz</td><td>RX + 2Na + R'X</td><td>R-R' (symmetrical better)</td><td>Dry ether</td></tr>
+        <tr><td>Kolbe's electrolysis</td><td>RCOONa (aq)</td><td>R-R + CO₂</td><td>Electrolysis</td></tr>
+        <tr><td>Soda lime decarboxylation</td><td>RCOONa + NaOH</td><td>R-H</td><td>CaO, Δ</td></tr>
+        <tr><td>Clemmensen reduction</td><td>C=O</td><td>CH₂</td><td>Zn-Hg / conc. HCl</td></tr>
+        <tr><td>Wolff-Kishner</td><td>C=O</td><td>CH₂</td><td>NH₂NH₂, KOH/EtOH</td></tr>
+        <tr><td>Rosenmund</td><td>RCOCl</td><td>RCHO</td><td>H₂, Pd/BaSO₄ (poisoned)</td></tr>
+        <tr><td>Stephen's reduction</td><td>RCN</td><td>RCHO</td><td>SnCl₂ / HCl</td></tr>
+        <tr><td>Etard reaction</td><td>ArCH₃</td><td>ArCHO</td><td>CrO₂Cl₂</td></tr>
+        <tr><td>Gattermann-Koch</td><td>ArH</td><td>ArCHO</td><td>CO/HCl, AlCl₃, CuCl</td></tr>
+        <tr><td>Gattermann aldehyde</td><td>ArH</td><td>ArCHO</td><td>HCN/HCl, AlCl₃</td></tr>
+        <tr><td>Aldol condensation</td><td>Carbonyl + α-H</td><td>α,β-unsaturated carbonyl</td><td>dil. NaOH/acid</td></tr>
+        <tr><td>Cannizzaro</td><td>RCHO (no α-H)</td><td>RCOOH + RCH₂OH</td><td>Conc. NaOH (50%)</td></tr>
+        <tr><td>Hell-Volhard-Zelinsky</td><td>RCOOH + X₂</td><td>α-halo acid</td><td>Red P catalyst</td></tr>
+        <tr><td>Reimer-Tiemann</td><td>PhOH + CHCl₃</td><td>Salicylaldehyde (o-CHO)</td><td>NaOH</td></tr>
+        <tr><td>Kolbe-Schmitt</td><td>PhONa + CO₂</td><td>Salicylic acid</td><td>125°C, 5 atm, then H⁺</td></tr>
+        <tr><td>Williamson synthesis</td><td>RX (1°) + R'ONa</td><td>R-O-R' (ether)</td><td>SN2</td></tr>
+        <tr><td>Sandmeyer's</td><td>ArN₂⁺ + CuX</td><td>ArX</td><td>Cu salt; X = Cl, Br, CN</td></tr>
+        <tr><td>Balz-Schiemann</td><td>ArN₂⁺ + HBF₄</td><td>ArF</td><td>Dry heat of ArN₂BF₄</td></tr>
+        <tr><td>Gabriel synthesis</td><td>Phthalimide + RX</td><td>1° RNH₂</td><td>KOH then hydrolysis</td></tr>
+        <tr><td>Hoffmann bromamide</td><td>RCONH₂ + Br₂</td><td>RNH₂ (−1 C)</td><td>NaOH</td></tr>
+        <tr><td>Schotten-Baumann</td><td>ROH/RNH₂ + RCOCl</td><td>Ester/Amide</td><td>Base (pyridine)</td></tr>
+        <tr><td>Kucherov</td><td>RC≡CH + H₂O</td><td>Carbonyl compound</td><td>HgSO₄/H₂SO₄</td></tr>
+        <tr><td>Diels-Alder</td><td>Diene + dienophile</td><td>Cyclohexene ring</td><td>[4+2] cycloaddition</td></tr>
+        <tr><td>Carbylamine test</td><td>1° amine + CHCl₃</td><td>Isocyanide (R-NC)</td><td>KOH, foul smell</td></tr>
+        <tr><td>Coupling reaction</td><td>ArN₂⁺ + Ar'H(-OH/-NH₂)</td><td>Azo dye (Ar-N=N-Ar')</td><td>pH 5-6 (amine) or 9-10 (phenol)</td></tr>
+        <tr><td>Hydroboration-oxidation</td><td>Alkene</td><td>Anti-Markovnikov alcohol</td><td>BH₃/THF then H₂O₂/OH⁻</td></tr>
+        <tr><td>Oxymercuration-demercuration</td><td>Alkene</td><td>Markovnikov alcohol</td><td>Hg(OAc)₂/H₂O then NaBH₄</td></tr>
+      </table>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════════════ -->
+<!-- REVISION STRATEGY CARD -->
+<!-- ══════════════════════════════════════════════════════════════ -->
+<div class="card" style="margin-top:30px; background: linear-gradient(135deg, rgba(129,140,248,0.08), rgba(251,146,60,0.08)); border: 1px solid rgba(129,140,248,0.25);">
+  <div class="card-title" style="color:var(--accent2); font-size:1.1em">⏱️ 5-Hour Revision Plan</div>
+  <div class="grid-3">
+    <div>
+      <div class="mini-head" style="color:var(--accent4)">Hour 1 – GOC + Hydrocarbons</div>
+      <ul class="notes">
+        <li>Bond cleavage, intermediates, stability orders</li>
+        <li>Electronic effects (I, M, H) – applications</li>
+        <li>Alkene EAR, alkyne special reactions</li>
+        <li>Benzene ESR, directing effects</li>
+      </ul>
+    </div>
+    <div>
+      <div class="mini-head" style="color:var(--accent2)">Hour 2 – Isomerism</div>
+      <ul class="notes">
+        <li>All types of structural isomerism</li>
+        <li>GI conditions: Z/E vs cis/trans</li>
+        <li>OI: chiral centre, R/S, meso, enantiomers vs diastereomers</li>
+        <li>Conformations: staggered vs eclipsed</li>
+      </ul>
+    </div>
+    <div>
+      <div class="mini-head" style="color:var(--accent)">Hour 3 – Haloalkanes + APE</div>
+      <ul class="notes">
+        <li>SN1 vs SN2 full comparison</li>
+        <li>Nucleophilicity & leaving group ability</li>
+        <li>Alcohol oxidation, phenol ESR, ether cleavage</li>
+        <li>Named reactions in this chapter</li>
+      </ul>
+    </div>
+    <div>
+      <div class="mini-head" style="color:var(--accent6)">Hour 4 – Carbonyl + Acids</div>
+      <ul class="notes">
+        <li>NAR rate, all addition reactions</li>
+        <li>Aldol, Cannizzaro, Iodoform test</li>
+        <li>Acid derivative reactivity order</li>
+        <li>Reducing agents comparison table</li>
+      </ul>
+    </div>
+    <div>
+      <div class="mini-head" style="color:var(--accent7)">Hour 5 – Amines + Biomolecules</div>
+      <ul class="notes">
+        <li>Amine basicity orders, all tests</li>
+        <li>Diazonium salt reactions (Sandmeyer, etc.)</li>
+        <li>Carbohydrates, proteins, vitamins table</li>
+        <li>Named reactions revision (full table above)</li>
+      </ul>
+    </div>
+    <div>
+      <div class="mini-head" style="color:var(--green)">Final 30 min – Formula Blitz</div>
+      <ul class="notes">
+        <li>Go through all stability order chains</li>
+        <li>Refresh all +ve test conditions</li>
+        <li>Scan named reactions table once</li>
+        <li>Check all "exceptions" highlighted in ⚠️ boxes</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div style="text-align:center; padding:40px 20px 30px; color:var(--muted); font-size:12px; border-top:1px solid var(--border); margin-top:40px;">
+  <div style="font-family:'Rajdhani',sans-serif; font-size:18px; color:var(--accent2); font-weight:700; margin-bottom:8px;">🔥 NEET 2026 – ORGANIC CHEMISTRY CONQUERED!</div>
+  <div>Mechanisms over memorization · Exceptions are the real NEET questions · Stay consistent!</div>
+</div>
+
+</div><!-- end container -->
+</body>
+</html>
